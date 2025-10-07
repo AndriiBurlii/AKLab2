@@ -1,0 +1,4 @@
+/home/burliy/lab2/test2/CMakeFiles/calc.dir
+/home/burliy/lab2/test2/CMakeFiles/main.dir
+/home/burliy/lab2/test2/CMakeFiles/edit_cache.dir
+/home/burliy/lab2/test2/CMakeFiles/rebuild_cache.dir
